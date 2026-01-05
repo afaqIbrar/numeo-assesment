@@ -1,0 +1,29 @@
+{
+  "name": "voice-translation-backend",
+  "version": "1.0.0",
+  "description": "Backend for voice translation app",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "dotenv": "^16.4.7",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.2",
+    "@types/node": "^22.13.10",
+    "@types/express": "^5.0.0",
+    "@types/socket.io": "^3.0.0",
+    "@types/cors": "^2.8.17"
+  }
+}
